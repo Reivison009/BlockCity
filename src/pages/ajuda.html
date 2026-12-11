@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="BlockCity, comunidade Minecraft Java e Bedrock. Conheça os recursos e novidades do servidor."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>Central de ajuda | BlockCity</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <!-- @assets -->
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="Central de ajuda | BlockCity" property="og:title" />
+    <meta
+      content="BlockCity, comunidade Minecraft Java e Bedrock. Conheça os recursos e novidades do servidor."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <!-- @seo -->
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <!-- @header -->
+    <main class="page-shell page-help" data-page="ajuda" id="conteudo">
+      <div class="page-intro">
+        <div class="section-eyebrow"><span class="eyebrow-line"></span>SUPORTE / AJUDA</div>
+        <h1>Como podemos ajudar?</h1>
+        <p>Encontre respostas rápidas sobre acesso, economia e suporte.</p>
+      </div>
+      <div class="help-layout">
+        <section class="help-questions">
+          <label for="help-search">Pesquisar na central</label
+          ><input
+            autocomplete="off"
+            id="help-search"
+            placeholder="Buscar por IP, Bedrock, economia..."
+            type="search"
+          />
+          <div class="help-faq" id="faq-list">
+            <details class="faq" data-search="qual é o ip? {{address}}">
+              <summary>Qual é o IP?</summary>
+              <p>{{address}}</p>
+            </details>
+            <details
+              class="faq"
+              data-search="como entrar pelo java? abra multijogador, adicione um servidor e informe o ip do blockcity."
+            >
+              <summary>Como entrar pelo Java?</summary>
+              <p>Abra Multijogador, adicione um servidor e informe o IP do BlockCity.</p>
+            </details>
+            <details
+              class="faq"
+              data-search="como entrar pelo bedrock? use a opção de adicionar servidor, quando disponível na sua plataforma. endereço {{address}} e porta bedrock {{bedrockPort}}."
+            >
+              <summary>Como entrar pelo Bedrock?</summary>
+              <p>
+                Use a opção de adicionar servidor, quando disponível na sua plataforma. Preencha o
+                endereço <strong>{{address}}</strong> e a porta
+                <strong data-bedrock-port>{{bedrockPort}}</strong>.
+              </p>
+            </details>
+            <details
+              class="faq"
+              data-search="como ganhar bc$? conheça as opções de venda e comércio na página economia."
+            >
+              <summary>Como ganhar BC$?</summary>
+              <p>Conheça as opções de venda e comércio na página Economia.</p>
+            </details>
+            <details
+              class="faq"
+              data-search="onde encontro os comandos? acesse a página comandos no site."
+            >
+              <summary>Onde encontro os comandos?</summary>
+              <p>Acesse a página Comandos no site.</p>
+            </details>
+            <details
+              class="faq"
+              data-search="como pedir suporte? entre no discord e procure os canais de suporte ou tickets."
+            >
+              <summary>Como pedir suporte?</summary>
+              <p>Entre no Discord e procure os canais de suporte ou tickets.</p>
+            </details>
+          </div>
+          <p hidden="" id="help-empty">Nenhuma resposta encontrada. Tente outra palavra.</p>
+        </section>
+        <aside class="help-aside">
+          <span class="mini-label">AINDA COM DÚVIDA?</span>
+          <h2>Fale com a equipe.</h2>
+          <p>Para problemas com conta, terrenos e conexão, procure o suporte no Discord.</p>
+          <a
+            class="button button-outline"
+            data-discord-link=""
+            href="{{discordUrl}}"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Abrir suporte <span aria-hidden="true">↗</span></a
+          ><a class="text-link" href="comandos.html">Consultar comandos ↗</a>
+        </aside>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

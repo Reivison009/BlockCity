@@ -1,0 +1,5 @@
+Capturas do BlockCity fornecidas pela administração.
+Fotos do lobby, dos NPCs, do pódio e do painel de missões.
+Convertemos os JPEG originais para WebP e removemos apenas controles do celular via recorte.
+Não há fotos de Survival ou Creative neste pacote.
+Para incluir esses mundos, coloque survival.webp e creative.webp nesta pasta.

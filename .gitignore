@@ -1,0 +1,7 @@
+node_modules/
+.preview/
+*.log
+
+dist/
+.tools/
+.netlify/

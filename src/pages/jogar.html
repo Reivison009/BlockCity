@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="IP e instruções para conectar ao BlockCity com Java e Bedrock."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>Como jogar | BlockCity</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <!-- @assets -->
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="Como jogar | BlockCity" property="og:title" />
+    <meta
+      content="IP e instruções para conectar ao BlockCity com Java e Bedrock."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <!-- @seo -->
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <!-- @header -->
+    <main class="inner-page page-shell page-legacy page-jogar" data-page="jogar" id="conteudo">
+      <div class="page-heading">
+        <a href="index.html">BlockCity</a><span>/</span>
+        <h1>Como jogar</h1>
+      </div>
+      <section class="explore section" id="jogar">
+        <div class="section-heading">
+          <div><h2>Conectar ao servidor</h2></div>
+          <p>Java {{version}} · Bedrock via Geyser</p>
+        </div>
+        <div class="join-layout">
+          <div class="connection-card">
+            <div class="server-address" id="server-address">{{address}}</div>
+            <button class="button" disabled="" id="copy-ip">IP ainda não informado</button>
+            <p aria-live="polite" class="secondary" id="copy-feedback" role="status">
+              Copie o endereço e adicione no Minecraft.
+            </p>
+            <dl class="server-details">
+              <div>
+                <dt>Edição</dt>
+                <dd id="server-edition">Java e Bedrock via Geyser</dd>
+              </div>
+              <div>
+                <dt>Versão base (Java)</dt>
+                <dd id="server-version">{{version}}</dd>
+              </div>
+              <div id="port-row">
+                <dt>Porta Bedrock</dt>
+                <dd id="server-port" data-bedrock-port>{{bedrockPort}}</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="join-guide">
+            <div aria-label="Instruções por edição" class="edition-tabs" role="tablist">
+              <button
+                aria-controls="guide-panel"
+                aria-selected="true"
+                data-edition="java"
+                id="tab-java"
+                role="tab"
+              >
+                Minecraft Java</button
+              ><button
+                aria-controls="guide-panel"
+                aria-selected="false"
+                data-edition="bedrock"
+                id="tab-bedrock"
+                role="tab"
+                tabindex="-1"
+              >
+                Minecraft Bedrock
+              </button>
+            </div>
+            <div aria-labelledby="tab-java" id="guide-panel" role="tabpanel" tabindex="0">
+              <h3 id="guide-title">Como adicionar no Java</h3>
+              <ol id="guide-steps">
+                <li>Abra o Minecraft na versão aceita pelo servidor.</li>
+                <li>
+                  Entre em <strong>Multijogador</strong> e clique em
+                  <strong>Adicionar servidor</strong>.
+                </li>
+                <li>Coloque BlockCity no nome e preencha o endereço do servidor.</li>
+                <li>Salve, selecione BlockCity e clique em <strong>Entrar no servidor</strong>.</li>
+              </ol>
+            </div>
+            <p class="compatibility-note">
+              Java e Bedrock são aceitos via Geyser. No Bedrock, use a porta {{bedrockPort}}.
+              Confirme no Discord a versão compatível com o servidor.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section first-steps" id="primeiros-passos">
+        <div>
+          <h2>Primeira vez por aqui?</h2>
+          <p>Use esta lista para organizar sua entrada no servidor.</p>
+          <p aria-live="polite" class="checklist-progress" id="checklist-progress" role="status">
+            0 de 4 passos concluídos
+          </p>
+          <p class="local-note">A marcação fica salva somente neste navegador.</p>
+          <button class="quiet-button" hidden="" id="reset-checklist" type="button">
+            Limpar marcações
+          </button>
+        </div>
+        <div class="checklist">
+          <label
+            ><input data-onboarding="edition" type="checkbox" /><span
+              ><strong>Conferi minha edição e versão</strong
+              ><small
+                >Java {{version}}. Bedrock: porta {{bedrockPort}}; confirme a versão compatível no
+                Discord.</small
+              ></span
+            ></label
+          ><label
+            ><input data-onboarding="server" type="checkbox" /><span
+              ><strong>Adicionei o BlockCity no Minecraft</strong
+              ><small>Use o IP informado acima e siga o guia da sua edição.</small></span
+            ></label
+          ><label
+            ><input data-onboarding="rules" type="checkbox" /><span
+              ><strong>Li as regras no Discord</strong
+              ><small>Confira as orientações da administração antes de jogar.</small></span
+            ></label
+          ><label
+            ><input data-onboarding="login" type="checkbox" /><span
+              ><strong>Entrei e segui as instruções de login</strong
+              ><small
+                >Jogadores Java sem autenticação oficial precisam registrar uma senha.</small
+              ></span
+            ></label
+          ><a class="plain-link" href="comandos.html">Consultar os comandos do servidor</a>
+        </div>
+      </section>
+      <section class="faq section" id="duvidas">
+        <div>
+          <h2>Perguntas frequentes</h2>
+          <p>Seu guia para começar no BlockCity.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>Qual é o IP do BlockCity?</summary>
+            <p id="faq-ip">
+              {{address}}. Copie o endereço na seção “Conectar ao servidor” e adicione no Minecraft.
+            </p>
+          </details>
+          <details>
+            <summary>Posso jogar no Java e no Bedrock?</summary>
+            <p id="faq-edition">
+              Sim. O servidor usa Paper {{version}} e aceita Java e Bedrock via Geyser. No Bedrock,
+              use a porta {{bedrockPort}} e confirme a versão compatível no Discord.
+            </p>
+          </details>
+          <details>
+            <summary>Preciso registrar uma senha?</summary>
+            <p>
+              Jogadores Java sem autenticação oficial precisam registrar uma senha. Jogadores
+              Bedrock entram sem senha. Até realizar o login, jogadores não autenticados ficam com
+              restrições. Siga as instruções exibidas pelo servidor ao entrar.
+            </p>
+          </details>
+          <details>
+            <summary>Minha skin aparece no servidor?</summary>
+            <p>
+              Jogadores Java originais mantêm a skin da conta. A aparência Steve foi solicitada como
+              padrão para quem não tem skin; essa configuração ainda precisa de confirmação.
+            </p>
+          </details>
+          <details>
+            <summary>As missões e os VIPs já estão disponíveis?</summary>
+            <p>
+              As missões e caçadas ainda não têm confirmação de testes completos. Os planos VIP e
+              VIP+ têm compras planejadas por tickets no Discord. Consulte a administração para
+              saber o que está liberado.
+            </p>
+          </details>
+          <details>
+            <summary>Onde encontro a comunidade e as novidades?</summary>
+            <p id="community-info">
+              No Discord você encontra regras, cargos, tickets, anúncios e enquetes. A atualização
+              1.1 tem foco na economia; a 1.2 prevê uma enquete de novidades, incluindo profissões e
+              trabalhos.
+            </p>
+            <a
+              class="community-link"
+              data-discord-link=""
+              href="{{discordUrl}}"
+              id="discord-link"
+              rel="noopener noreferrer"
+              target="_blank"
+              >Entrar no Discord</a
+            >
+          </details>
+        </div>
+      </section>
+      <section class="section connection-help" id="ajuda">
+        <div>
+          <h2>Não conseguiu entrar?</h2>
+          <p>Confira estes pontos antes de abrir um ticket.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>O endereço não conecta</summary>
+            <p>
+              Confira se copiou <strong>{{address}}</strong> sem espaços. Se continuar sem conectar,
+              consulte os anúncios no Discord e informe à equipe a mensagem de erro que aparece no
+              jogo.
+            </p>
+          </details>
+          <details>
+            <summary>O Minecraft diz que a versão é incompatível</summary>
+            <p>
+              A versão base do servidor Java é {{version}}. Para Bedrock, confirme no Discord a
+              versão atualmente aceita pelo Geyser. O número da versão Java não indica a versão do
+              Bedrock.
+            </p>
+          </details>
+          <details>
+            <summary>Não sei qual porta usar no Bedrock</summary>
+            <p>
+              Use a porta <strong data-bedrock-port>{{bedrockPort}}</strong> e o endereço
+              <strong>{{address}}</strong>. Sua plataforma precisa permitir adicionar servidores
+              externos.
+            </p>
+          </details>
+          <a
+            class="button secondary-button"
+            data-discord-link=""
+            href="{{discordUrl}}"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Pedir ajuda no Discord</a
+          >
+        </div>
+      </section>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

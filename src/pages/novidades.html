@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="BlockCity, comunidade Minecraft Java e Bedrock. Conheça os recursos e novidades do servidor."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>Central de novidades | BlockCity</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <!-- @assets -->
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="Central de novidades | BlockCity" property="og:title" />
+    <meta
+      content="BlockCity, comunidade Minecraft Java e Bedrock. Conheça os recursos e novidades do servidor."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <!-- @seo -->
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <!-- @header -->
+    <main class="page-shell page-news" data-page="novidades" id="conteudo">
+      <div class="page-intro">
+        <div class="section-eyebrow"><span class="eyebrow-line"></span>COMUNIDADE / NOTÍCIAS</div>
+        <h1>Novidades</h1>
+        <p>Comunicados, mudanças e atualizações da comunidade em um só lugar.</p>
+      </div>
+      <div class="news-layout">
+        <div>
+          <div class="news-list-head">
+            <span class="mini-label">PUBLICAÇÕES</span><span>Atualizado pela equipe</span>
+          </div>
+          <div aria-live="polite" class="news-list" id="news-list">
+            <p>Carregando comunicados...</p>
+          </div>
+        </div>
+        <aside class="news-aside">
+          <span class="mini-label">ACOMPANHE O SERVIDOR</span>
+          <h2>Fique por dentro.</h2>
+          <p>O Discord reúne os avisos e os canais oficiais da comunidade.</p>
+          <a
+            class="button button-outline"
+            data-discord-link=""
+            href="{{discordUrl}}"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Abrir Discord <span aria-hidden="true">↗</span></a
+          >
+          <p class="tiny-note">
+            A equipe publica novidades editando <code>data/novidades.json</code>.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

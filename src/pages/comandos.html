@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="Busque e copie os comandos de economia, terrenos e lotes do BlockCity."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>Comandos | BlockCity</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <!-- @assets -->
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="Comandos | BlockCity" property="og:title" />
+    <meta
+      content="Busque e copie os comandos de economia, terrenos e lotes do BlockCity."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <!-- @seo -->
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <!-- @header -->
+    <main
+      class="inner-page page-shell page-legacy page-comandos"
+      data-page="comandos"
+      id="conteudo"
+    >
+      <div class="page-heading">
+        <a href="index.html">BlockCity</a><span>/</span>
+        <h1>Comandos</h1>
+      </div>
+      <section aria-labelledby="command-title" class="command-directory">
+        <h2 id="command-title">Encontre o comando que precisa.</h2>
+        <p>
+          Copie o comando e cole no chat do Minecraft. A disponibilidade depende do modo e das
+          permissões do servidor.
+        </p>
+        <div class="command-tools" hidden="" id="command-tools">
+          <div class="command-search">
+            <label for="command-search">Buscar comando</label
+            ><input
+              aria-controls="command-results"
+              autocomplete="off"
+              id="command-search"
+              placeholder="Ex.: vender, terreno, lote…"
+              type="search"
+            />
+          </div>
+          <fieldset class="command-filters">
+            <legend>Categoria</legend>
+            <div>
+              <button aria-pressed="true" data-command-filter="all" type="button">Todos</button
+              ><button aria-pressed="false" data-command-filter="economia" type="button">
+                Economia</button
+              ><button aria-pressed="false" data-command-filter="survival" type="button">
+                Terrenos</button
+              ><button aria-pressed="false" data-command-filter="lotes" type="button">Lotes</button>
+            </div>
+          </fieldset>
+        </div>
+        <p aria-live="polite" class="command-count" id="command-count" role="status">10 comandos</p>
+        <div id="command-results">
+          <article class="command-row" data-category="economia">
+            <div class="command-name"><span>Economia</span><code id="command-0">/loja</code></div>
+            <div>
+              <h3>Abrir a loja</h3>
+              <p>Acesse a loja pelo menu do servidor.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /loja"
+              class="command-copy"
+              data-copy-command="/loja"
+              data-copy-target="command-0"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="economia">
+            <div class="command-name">
+              <span>Economia</span><code id="command-1">/vender mao</code>
+            </div>
+            <div>
+              <h3>Vender o item na mão</h3>
+              <p>Use com um item aceito pela loja oficial.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /vender mao"
+              class="command-copy"
+              data-copy-command="/vender mao"
+              data-copy-target="command-1"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="economia">
+            <div class="command-name">
+              <span>Economia</span><code id="command-2">/vender tudo</code>
+            </div>
+            <div>
+              <h3>Vender itens do inventário</h3>
+              <p>Venda os itens aceitos pela loja. Confira seu inventário antes de executar.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /vender tudo"
+              class="command-copy"
+              data-copy-command="/vender tudo"
+              data-copy-target="command-2"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="survival">
+            <div class="command-name">
+              <span>Terrenos · Survival</span><code id="command-3">/terreno criar</code>
+            </div>
+            <div>
+              <h3>Iniciar um terreno</h3>
+              <p>Comece a criação de uma área no Survival.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /terreno criar"
+              class="command-copy"
+              data-copy-command="/terreno criar"
+              data-copy-target="command-3"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="survival">
+            <div class="command-name">
+              <span>Terrenos · Survival</span><code id="command-4">/terreno confirmar</code>
+            </div>
+            <div>
+              <h3>Confirmar o terreno</h3>
+              <p>Conclua a criação após conferir a área e as instruções do servidor.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /terreno confirmar"
+              class="command-copy"
+              data-copy-command="/terreno confirmar"
+              data-copy-target="command-4"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="lotes">
+            <div class="command-name">
+              <span>Lotes</span><code id="command-5">/lote criar</code>
+            </div>
+            <div>
+              <h3>Iniciar um lote</h3>
+              <p>Comece a criação de um lote. Siga as instruções exibidas no jogo.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /lote criar"
+              class="command-copy"
+              data-copy-command="/lote criar"
+              data-copy-target="command-5"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="lotes">
+            <div class="command-name">
+              <span>Lotes</span><code id="command-6">/lote confirmar</code>
+            </div>
+            <div>
+              <h3>Confirmar o lote</h3>
+              <p>Confirme a criação depois de revisar as informações no jogo.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /lote confirmar"
+              class="command-copy"
+              data-copy-command="/lote confirmar"
+              data-copy-target="command-6"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="lotes">
+            <div class="command-name">
+              <span>Lotes</span><code id="command-7">/lote cancelar</code>
+            </div>
+            <div>
+              <h3>Cancelar a criação</h3>
+              <p>Cancele a criação em andamento.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /lote cancelar"
+              class="command-copy"
+              data-copy-command="/lote cancelar"
+              data-copy-target="command-7"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="lotes">
+            <div class="command-name">
+              <span>Lotes</span><code id="command-8">/lote listar</code>
+            </div>
+            <div>
+              <h3>Listar lotes</h3>
+              <p>Consulte a lista de lotes.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /lote listar"
+              class="command-copy"
+              data-copy-command="/lote listar"
+              data-copy-target="command-8"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+          <article class="command-row" data-category="lotes">
+            <div class="command-name"><span>Lotes</span><code id="command-9">/lote info</code></div>
+            <div>
+              <h3>Consultar um lote</h3>
+              <p>Veja as informações do lote.</p>
+            </div>
+            <button
+              aria-label="Copiar comando /lote info"
+              class="command-copy"
+              data-copy-command="/lote info"
+              data-copy-target="command-9"
+              hidden=""
+              type="button"
+            >
+              Copiar
+            </button>
+          </article>
+        </div>
+        <div class="command-empty" hidden="" id="command-empty">
+          <h3>Nenhum comando encontrado.</h3>
+          <p>Tente outra palavra ou escolha uma categoria diferente.</p>
+          <button class="button secondary-button" id="reset-command-search" type="button">
+            Limpar filtros
+          </button>
+        </div>
+        <p aria-live="polite" class="command-feedback" id="command-feedback" role="status"></p>
+        <p class="availability-note">
+          Os comandos de autenticação devem seguir as instruções exibidas no jogo. Em caso de
+          dúvida,
+          <a data-discord-link="" href="{{discordUrl}}" rel="noopener noreferrer" target="_blank"
+            >peça ajuda no Discord</a
+          >.
+        </p>
+      </section>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>

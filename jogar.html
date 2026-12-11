@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<!-- Gerado por scripts/build.mjs. Edite src/pages/ e src/components/. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="IP e instruções para conectar ao BlockCity com Java e Bedrock."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>Como jogar | BlockCity</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <link href="assets/css/site.css" rel="stylesheet" />
+    <script defer src="config/server-config.js"></script>
+    <script defer src="assets/js/app.js"></script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/portal.js"></script>
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/motion.js"></script>
+
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="Como jogar | BlockCity" property="og:title" />
+    <meta
+      content="IP e instruções para conectar ao BlockCity com Java e Bedrock."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <meta property="og:image" content="assets/blockcity-logo.png" />
+    <meta property="og:image:alt" content="Logo oficial do BlockCity. Onde cada bloco importa." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="assets/blockcity-logo.png" />
+    <meta name="twitter:image:alt" content="Logo oficial do BlockCity. Onde cada bloco importa." />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="header" id="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="BlockCity, início"
+          ><img
+            class="brand-logo"
+            src="assets/blockcity-mark.png"
+            alt=""
+            width="76"
+            height="57"
+          /><span class="brand-name">Block<span>City</span></span></a
+        >
+        <button
+          type="button"
+          class="menu-button"
+          aria-controls="navigation"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="menu-bars" aria-hidden="true"></span><span>Menu</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Menu principal">
+          <a class="nav-link" href="index.html">Início</a
+          ><a class="nav-link" href="modos.html">Modos</a
+          ><a class="nav-link" href="galeria.html">Galeria</a>
+          <details class="nav-group">
+            <summary>Mais</summary>
+            <div class="nav-dropdown simple-dropdown">
+              <div class="dropdown-column">
+                <span class="dropdown-heading">No servidor</span><a href="jogar.html">Como jogar</a
+                ><a href="economia.html">Economia</a><a href="mercado.html">Mercado</a
+                ><a href="missoes.html">Missões</a><a href="comandos.html">Comandos</a>
+              </div>
+              <div class="dropdown-column">
+                <span class="dropdown-heading">Comunidade</span
+                ><a href="comunidade.html">Comunidade</a><a href="ranking.html">Ranking</a
+                ><a href="novidades.html">Novidades</a><a href="vip.html">VIP</a
+                ><a href="ajuda.html">Ajuda</a><a href="regras.html">Regras</a>
+              </div>
+            </div>
+          </details>
+        </nav>
+        <a class="nav-join" href="jogar.html">Entrar no servidor</a>
+      </div>
+    </header>
+
+    <main class="inner-page page-shell page-legacy page-jogar" data-page="jogar" id="conteudo">
+      <div class="page-heading">
+        <a href="index.html">BlockCity</a><span>/</span>
+        <h1>Como jogar</h1>
+      </div>
+      <section class="explore section" id="jogar">
+        <div class="section-heading">
+          <div><h2>Conectar ao servidor</h2></div>
+          <p>Java 1.21.5 · Bedrock via Geyser</p>
+        </div>
+        <div class="join-layout">
+          <div class="connection-card">
+            <div class="server-address" id="server-address">blockcity-jogar.mcsh.gg</div>
+            <button class="button" disabled="" id="copy-ip">IP ainda não informado</button>
+            <p aria-live="polite" class="secondary" id="copy-feedback" role="status">
+              Copie o endereço e adicione no Minecraft.
+            </p>
+            <dl class="server-details">
+              <div>
+                <dt>Edição</dt>
+                <dd id="server-edition">Java e Bedrock via Geyser</dd>
+              </div>
+              <div>
+                <dt>Versão base (Java)</dt>
+                <dd id="server-version">1.21.5</dd>
+              </div>
+              <div id="port-row">
+                <dt>Porta Bedrock</dt>
+                <dd id="server-port" data-bedrock-port>19132</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="join-guide">
+            <div aria-label="Instruções por edição" class="edition-tabs" role="tablist">
+              <button
+                aria-controls="guide-panel"
+                aria-selected="true"
+                data-edition="java"
+                id="tab-java"
+                role="tab"
+              >
+                Minecraft Java</button
+              ><button
+                aria-controls="guide-panel"
+                aria-selected="false"
+                data-edition="bedrock"
+                id="tab-bedrock"
+                role="tab"
+                tabindex="-1"
+              >
+                Minecraft Bedrock
+              </button>
+            </div>
+            <div aria-labelledby="tab-java" id="guide-panel" role="tabpanel" tabindex="0">
+              <h3 id="guide-title">Como adicionar no Java</h3>
+              <ol id="guide-steps">
+                <li>Abra o Minecraft na versão aceita pelo servidor.</li>
+                <li>
+                  Entre em <strong>Multijogador</strong> e clique em
+                  <strong>Adicionar servidor</strong>.
+                </li>
+                <li>Coloque BlockCity no nome e preencha o endereço do servidor.</li>
+                <li>Salve, selecione BlockCity e clique em <strong>Entrar no servidor</strong>.</li>
+              </ol>
+            </div>
+            <p class="compatibility-note">
+              Java e Bedrock são aceitos via Geyser. No Bedrock, use a porta 19132. Confirme no
+              Discord a versão compatível com o servidor.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section first-steps" id="primeiros-passos">
+        <div>
+          <h2>Primeira vez por aqui?</h2>
+          <p>Use esta lista para organizar sua entrada no servidor.</p>
+          <p aria-live="polite" class="checklist-progress" id="checklist-progress" role="status">
+            0 de 4 passos concluídos
+          </p>
+          <p class="local-note">A marcação fica salva somente neste navegador.</p>
+          <button class="quiet-button" hidden="" id="reset-checklist" type="button">
+            Limpar marcações
+          </button>
+        </div>
+        <div class="checklist">
+          <label
+            ><input data-onboarding="edition" type="checkbox" /><span
+              ><strong>Conferi minha edição e versão</strong
+              ><small
+                >Java 1.21.5. Bedrock: porta 19132; confirme a versão compatível no Discord.</small
+              ></span
+            ></label
+          ><label
+            ><input data-onboarding="server" type="checkbox" /><span
+              ><strong>Adicionei o BlockCity no Minecraft</strong
+              ><small>Use o IP informado acima e siga o guia da sua edição.</small></span
+            ></label
+          ><label
+            ><input data-onboarding="rules" type="checkbox" /><span
+              ><strong>Li as regras no Discord</strong
+              ><small>Confira as orientações da administração antes de jogar.</small></span
+            ></label
+          ><label
+            ><input data-onboarding="login" type="checkbox" /><span
+              ><strong>Entrei e segui as instruções de login</strong
+              ><small
+                >Jogadores Java sem autenticação oficial precisam registrar uma senha.</small
+              ></span
+            ></label
+          ><a class="plain-link" href="comandos.html">Consultar os comandos do servidor</a>
+        </div>
+      </section>
+      <section class="faq section" id="duvidas">
+        <div>
+          <h2>Perguntas frequentes</h2>
+          <p>Seu guia para começar no BlockCity.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>Qual é o IP do BlockCity?</summary>
+            <p id="faq-ip">
+              blockcity-jogar.mcsh.gg. Copie o endereço na seção “Conectar ao servidor” e adicione
+              no Minecraft.
+            </p>
+          </details>
+          <details>
+            <summary>Posso jogar no Java e no Bedrock?</summary>
+            <p id="faq-edition">
+              Sim. O servidor usa Paper 1.21.5 e aceita Java e Bedrock via Geyser. No Bedrock, use a
+              porta 19132 e confirme a versão compatível no Discord.
+            </p>
+          </details>
+          <details>
+            <summary>Preciso registrar uma senha?</summary>
+            <p>
+              Jogadores Java sem autenticação oficial precisam registrar uma senha. Jogadores
+              Bedrock entram sem senha. Até realizar o login, jogadores não autenticados ficam com
+              restrições. Siga as instruções exibidas pelo servidor ao entrar.
+            </p>
+          </details>
+          <details>
+            <summary>Minha skin aparece no servidor?</summary>
+            <p>
+              Jogadores Java originais mantêm a skin da conta. A aparência Steve foi solicitada como
+              padrão para quem não tem skin; essa configuração ainda precisa de confirmação.
+            </p>
+          </details>
+          <details>
+            <summary>As missões e os VIPs já estão disponíveis?</summary>
+            <p>
+              As missões e caçadas ainda não têm confirmação de testes completos. Os planos VIP e
+              VIP+ têm compras planejadas por tickets no Discord. Consulte a administração para
+              saber o que está liberado.
+            </p>
+          </details>
+          <details>
+            <summary>Onde encontro a comunidade e as novidades?</summary>
+            <p id="community-info">
+              No Discord você encontra regras, cargos, tickets, anúncios e enquetes. A atualização
+              1.1 tem foco na economia; a 1.2 prevê uma enquete de novidades, incluindo profissões e
+              trabalhos.
+            </p>
+            <a
+              class="community-link"
+              data-discord-link=""
+              href="https://discord.gg/UyjSQc3YrE"
+              id="discord-link"
+              rel="noopener noreferrer"
+              target="_blank"
+              >Entrar no Discord</a
+            >
+          </details>
+        </div>
+      </section>
+      <section class="section connection-help" id="ajuda">
+        <div>
+          <h2>Não conseguiu entrar?</h2>
+          <p>Confira estes pontos antes de abrir um ticket.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>O endereço não conecta</summary>
+            <p>
+              Confira se copiou <strong>blockcity-jogar.mcsh.gg</strong> sem espaços. Se continuar
+              sem conectar, consulte os anúncios no Discord e informe à equipe a mensagem de erro
+              que aparece no jogo.
+            </p>
+          </details>
+          <details>
+            <summary>O Minecraft diz que a versão é incompatível</summary>
+            <p>
+              A versão base do servidor Java é 1.21.5. Para Bedrock, confirme no Discord a versão
+              atualmente aceita pelo Geyser. O número da versão Java não indica a versão do Bedrock.
+            </p>
+          </details>
+          <details>
+            <summary>Não sei qual porta usar no Bedrock</summary>
+            <p>
+              Use a porta <strong data-bedrock-port>19132</strong> e o endereço
+              <strong>blockcity-jogar.mcsh.gg</strong>. Sua plataforma precisa permitir adicionar
+              servidores externos.
+            </p>
+          </details>
+          <a
+            class="button secondary-button"
+            data-discord-link=""
+            href="https://discord.gg/UyjSQc3YrE"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Pedir ajuda no Discord</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-wrap">
+        <div class="footer-top">
+          <a href="index.html" class="footer-identity" aria-label="BlockCity, início"
+            ><img
+              src="assets/blockcity-mark.png"
+              alt=""
+              width="60"
+              height="44"
+              loading="lazy"
+            /><span class="footer-wordmark">Block<span>City</span></span></a
+          >
+          <p>Onde cada bloco importa.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="jogar.html">Como jogar</a><a href="regras.html">Regras</a
+          ><a href="galeria.html">Galeria</a
+          ><a
+            data-discord-link=""
+            href="https://discord.gg/UyjSQc3YrE"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Discord</a
+          >
+        </nav>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> BlockCity. Comunidade independente.</span
+          ><span>Não afiliado à Mojang ou Microsoft.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

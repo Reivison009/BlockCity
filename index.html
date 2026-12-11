@@ -1,142 +1,225 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZYVEX BOT - Site Oficial</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
-<body>
-    <!-- Header/Navegação -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <i class="fab fa-discord"></i>
-                <span>ZYVEX BOT</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#home">Início</a></li>
-                <li><a href="#features">Funcionalidades</a></li>
-                <li><a href="#commands">Comandos</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+<!-- Gerado por scripts/build.mjs. Edite src/pages/ e src/components/. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="BlockCity é uma comunidade Minecraft Java e Bedrock. Conheça Survival, Creative, Block Pillar, economia em BC$ e saiba como entrar no servidor."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>BlockCity | Onde cada bloco importa.</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <link href="assets/css/site.css" rel="stylesheet" />
+    <script defer src="config/server-config.js"></script>
+    <script defer src="assets/js/app.js"></script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/portal.js"></script>
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/motion.js"></script>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>ZYVEX BOT</h1>
-                <p>O bot mais completo para o seu servidor Discord! Gerencie canais, obtenha informações do Roblox e muito mais.</p>
-                <div class="hero-buttons">
-                    <a href="https://discord.com/oauth2/authorize?client_id=1352769411186168009" target="_blank" class="btn btn-primary">
-                        <i class="fab fa-discord"></i> Convidar Bot
-                    </a>
-                    <a href="#" class="btn btn-secondary">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="BlockCity | Onde cada bloco importa." property="og:title" />
+    <meta
+      content="BlockCity é uma comunidade Minecraft Java e Bedrock. Conheça Survival, Creative, Block Pillar, economia em BC$ e saiba como entrar no servidor."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <meta property="og:image" content="assets/blockcity-logo.png" />
+    <meta property="og:image:alt" content="Logo oficial do BlockCity. Onde cada bloco importa." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="assets/blockcity-logo.png" />
+    <meta name="twitter:image:alt" content="Logo oficial do BlockCity. Onde cada bloco importa." />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="header" id="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="BlockCity, início"
+          ><img
+            class="brand-logo"
+            src="assets/blockcity-mark.png"
+            alt=""
+            width="76"
+            height="57"
+          /><span class="brand-name">Block<span>City</span></span></a
+        >
+        <button
+          type="button"
+          class="menu-button"
+          aria-controls="navigation"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="menu-bars" aria-hidden="true"></span><span>Menu</span>
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Menu principal">
+          <a class="nav-link" href="index.html" aria-current="page">Início</a
+          ><a class="nav-link" href="modos.html">Modos</a
+          ><a class="nav-link" href="galeria.html">Galeria</a>
+          <details class="nav-group">
+            <summary>Mais</summary>
+            <div class="nav-dropdown simple-dropdown">
+              <div class="dropdown-column">
+                <span class="dropdown-heading">No servidor</span><a href="jogar.html">Como jogar</a
+                ><a href="economia.html">Economia</a><a href="mercado.html">Mercado</a
+                ><a href="missoes.html">Missões</a><a href="comandos.html">Comandos</a>
+              </div>
+              <div class="dropdown-column">
+                <span class="dropdown-heading">Comunidade</span
+                ><a href="comunidade.html">Comunidade</a><a href="ranking.html">Ranking</a
+                ><a href="novidades.html">Novidades</a><a href="vip.html">VIP</a
+                ><a href="ajuda.html">Ajuda</a><a href="regras.html">Regras</a>
+              </div>
             </div>
-            <div class="hero-image">
-                <i class="fab fa-discord"></i>
-            </div>
-        </div>
-    </section>
+          </details>
+        </nav>
+        <a class="nav-join" href="jogar.html">Entrar no servidor</a>
+      </div>
+    </header>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <h2>⚡ Funcionalidades</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <i class="fas fa-copy"></i>
-                <h3>Gerenciamento de Canais</h3>
-                <p>Copie e restaure toda a estrutura de canais do seu servidor com um clique.</p>
-            </div>
-            <div class="feature-card">
-                <i class="fab fa-roblox"></i>
-                <h3>Informações do Roblox</h3>
-                <p>Veja perfil, avatar, amigos e status de qualquer jogador do Roblox.</p>
-            </div>
-            <div class="feature-card">
-                <i class="fas fa-chart-line"></i>
-                <h3>Estatísticas Detalhadas</h3>
-                <p>Acompanhe informações do bot, ping, uptime e muito mais.</p>
-            </div>
-            <div class="feature-card">
-                <i class="fas fa-shield-alt"></i>
-                <h3>Administração</h3>
-                <p>Comandos de administração para gerenciar seu servidor com segurança.</p>
-            </div>
+    <main class="front" id="conteudo" data-page="inicio">
+      <section class="front-cover" aria-labelledby="home-title">
+        <img
+          class="cover-photo"
+          src="assets/screenshots/lobby.webp"
+          alt="Lobby real do BlockCity, com construções e portal roxo"
+          width="1370"
+          height="676"
+          fetchpriority="high"
+        />
+        <div class="front-cover-overlay"></div>
+        <div class="front-cover-content">
+          <span class="front-context"
+            ><span class="front-context-dot"></span> Minecraft Java + Bedrock</span
+          >
+          <h1 id="home-title">Entre no<br /><em>BlockCity.</em></h1>
+          <p>Survival, Creative, Block Pillar e uma comunidade para construir junto.</p>
+          <div class="front-actions">
+            <a href="jogar.html" class="button front-primary"
+              >Começar a jogar <span aria-hidden="true">↗</span></a
+            ><a href="galeria.html" class="front-secondary"
+              >Conhecer o servidor <span aria-hidden="true">↗</span></a
+            >
+          </div>
         </div>
-    </section>
-
-    <!-- Commands Section -->
-    <section id="commands" class="commands">
-        <h2>📋 Comandos Disponíveis</h2>
-        <div class="commands-grid">
-            <div class="command-card">
-                <div class="command-name">/restart</div>
-                <div class="command-desc">Reinicia o bot (apenas autorizados)</div>
-                <div class="command-category">admin</div>
-            </div>
-            <div class="command-card">
-                <div class="command-name">/copiar</div>
-                <div class="command-desc">Copia todos os canais do servidor e salva em JSON</div>
-                <div class="command-category">canais</div>
-            </div>
-            <div class="command-card">
-                <div class="command-name">/colar</div>
-                <div class="command-desc">Restaura os canais a partir de um arquivo JSON</div>
-                <div class="command-category">canais</div>
-            </div>
-            <div class="command-card">
-                <div class="command-name">/botinfo</div>
-                <div class="command-desc">Mostra informações detalhadas sobre o bot</div>
-                <div class="command-category">info</div>
-            </div>
-            <div class="command-card">
-                <div class="command-name">/robloxinfo</div>
-                <div class="command-desc">Mostra informações de um jogador do Roblox</div>
-                <div class="command-category">info</div>
-            </div>
-            <div class="command-card">
-                <div class="command-name">/help</div>
-                <div class="command-desc">Mostra todos os comandos disponíveis</div>
-                <div class="command-category">info</div>
-            </div>
+        <span class="front-photo-note">Captura real do lobby</span>
+      </section>
+      <section class="front-connect" aria-label="Endereço do BlockCity">
+        <div class="front-connect-copy">
+          <span class="front-connect-caption">IP do servidor</span
+          ><strong id="server-address">blockcity-jogar.mcsh.gg</strong>
+          <p id="copy-feedback" role="status" aria-live="polite">
+            Java e Bedrock no mesmo endereço.
+          </p>
+          <p class="bedrock-port-note">Porta Bedrock: <strong data-bedrock-port>19132</strong></p>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>ZYVEX BOT</h3>
-                <p>O bot completo para seu servidor Discord</p>
-            </div>
-            <div class="footer-section">
-                <h3>Links Úteis</h3>
-                <ul>
-                    <li><a href="https://discord.com/oauth2/authorize?client_id=1352769411186168009" target="_blank">Convidar Bot</a></li>
-                    <li><a href="#">Servidor Suporte</a></li>
-                    <li><a href="#">GitHub</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Contato</h3>
-                <p><i class="fab fa-discord"></i> Reivison009</p>
-                <p><i class="fab fa-github"></i> Reivison009</p>
-            </div>
+        <button class="button front-ip-copy" id="copy-ip" type="button" disabled>
+          Copiar IP <span aria-hidden="true">↗</span>
+        </button>
+      </section>
+      <section class="front-modes" aria-labelledby="choose-title">
+        <div class="front-section-label">
+          <h2 id="choose-title">O que você quer jogar?</h2>
+          <p>Três modos, cada um do seu jeito.</p>
         </div>
+        <div class="front-modes-list">
+          <a href="modos.html#survival" class="front-mode"
+            ><span class="front-mode-name">Survival</span
+            ><span class="front-mode-detail"
+              >Construa sua base, proteja terrenos e negocie usando BC$.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          ><a href="modos.html#creative" class="front-mode"
+            ><span class="front-mode-name">Creative</span
+            ><span class="front-mode-detail">Um espaço para construir e testar ideias.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          >
+          <a href="modos.html#block-pillar" class="front-mode front-mode-pillar"
+            ><span class="front-mode-name">Block Pillar</span
+            ><span class="front-mode-detail">Conheça o novo modo da BlockCity e descubra essa nova experiência dentro do servidor.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="front-scenes" aria-labelledby="scenes-title">
+        <div class="front-scenes-heading">
+          <div>
+            <h2 id="scenes-title">Por dentro do servidor</h2>
+            <p>Fotos feitas no BlockCity, sem imagem de banco.</p>
+          </div>
+          <a class="front-link" href="galeria.html"
+            >Abrir galeria <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="front-scenes-grid">
+          <a href="galeria.html" class="front-scene front-scene-wide"
+            ><img
+              src="assets/screenshots/lobby-noite.webp"
+              alt="Lobby do BlockCity à noite com lanternas acesas"
+              width="1370"
+              height="676"
+              loading="lazy"
+            /><span>Lobby à noite</span></a
+          ><a href="missoes.html" class="front-scene"
+            ><img
+              src="assets/screenshots/painel-missoes.webp"
+              alt="Painel de missões visto dentro do BlockCity"
+              width="1370"
+              height="676"
+              loading="lazy"
+            /><span>Missões</span></a
+          >
+        </div>
+      </section>
+      <section class="front-last">
+        <div>
+          <h2>O BlockCity é feito por quem joga.</h2>
+          <p>Entre no Discord para acompanhar notícias, conversar e participar da comunidade.</p>
+        </div>
+        <a
+          data-discord-link=""
+          class="front-link"
+          href="https://discord.gg/UyjSQc3YrE"
+          rel="noopener noreferrer"
+          target="_blank"
+          >Abrir Discord <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-wrap">
+        <div class="footer-top">
+          <a href="index.html" class="footer-identity" aria-label="BlockCity, início"
+            ><img
+              src="assets/blockcity-mark.png"
+              alt=""
+              width="60"
+              height="44"
+              loading="lazy"
+            /><span class="footer-wordmark">Block<span>City</span></span></a
+          >
+          <p>Onde cada bloco importa.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="jogar.html">Como jogar</a><a href="regras.html">Regras</a
+          ><a href="galeria.html">Galeria</a
+          ><a
+            data-discord-link=""
+            href="https://discord.gg/UyjSQc3YrE"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Discord</a
+          >
+        </nav>
         <div class="footer-bottom">
-            <p>&copy; 2025 ZYVEX BOT. Todos os direitos reservados.</p>
+          <span>© <span id="year">2026</span> BlockCity. Comunidade independente.</span
+          ><span>Não afiliado à Mojang ou Microsoft.</span>
         </div>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
-</body>
+  </body>
 </html>

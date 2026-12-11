@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#10171d" name="theme-color" />
+    <meta
+      content="BlockCity é uma comunidade Minecraft Java e Bedrock. Conheça Survival, Creative, Block Pillar, economia em BC$ e saiba como entrar no servidor."
+      name="description"
+    />
+    <meta content="index,follow" name="robots" />
+    <title>BlockCity | Onde cada bloco importa.</title>
+    <link href="assets/favicon-bc.png" rel="icon" type="image/png" />
+    <link href="assets/favicon-bc.png" rel="apple-touch-icon" />
+    <!-- @assets -->
+    <meta content="website" property="og:type" />
+    <meta content="BlockCity" property="og:site_name" />
+    <meta content="BlockCity | Onde cada bloco importa." property="og:title" />
+    <meta
+      content="BlockCity é uma comunidade Minecraft Java e Bedrock. Conheça Survival, Creative, Block Pillar, economia em BC$ e saiba como entrar no servidor."
+      property="og:description"
+    />
+    <meta content="pt_BR" property="og:locale" />
+    <!-- @seo -->
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <!-- @header -->
+    <main class="front" id="conteudo" data-page="inicio">
+      <section class="front-cover" aria-labelledby="home-title">
+        <img
+          class="cover-photo"
+          src="assets/screenshots/lobby.webp"
+          alt="Lobby real do BlockCity, com construções e portal roxo"
+          width="1370"
+          height="676"
+          fetchpriority="high"
+        />
+        <div class="front-cover-overlay"></div>
+        <div class="front-cover-content">
+          <span class="front-context"
+            ><span class="front-context-dot"></span> Minecraft Java + Bedrock</span
+          >
+          <h1 id="home-title">Entre no<br /><em>BlockCity.</em></h1>
+          <p>Survival, Creative, Block Pillar e uma comunidade para construir junto.</p>
+          <div class="front-actions">
+            <a href="jogar.html" class="button front-primary"
+              >Começar a jogar <span aria-hidden="true">↗</span></a
+            ><a href="galeria.html" class="front-secondary"
+              >Conhecer o servidor <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <span class="front-photo-note">Captura real do lobby</span>
+      </section>
+      <section class="front-connect" aria-label="Endereço do BlockCity">
+        <div class="front-connect-copy">
+          <span class="front-connect-caption">IP do servidor</span
+          ><strong id="server-address">{{address}}</strong>
+          <p id="copy-feedback" role="status" aria-live="polite">
+            Java e Bedrock no mesmo endereço.
+          </p>
+          <p class="bedrock-port-note">
+            Porta Bedrock: <strong data-bedrock-port>{{bedrockPort}}</strong>
+          </p>
+        </div>
+        <button class="button front-ip-copy" id="copy-ip" type="button" disabled>
+          Copiar IP <span aria-hidden="true">↗</span>
+        </button>
+      </section>
+      <section class="front-modes" aria-labelledby="choose-title">
+        <div class="front-section-label">
+          <h2 id="choose-title">O que você quer jogar?</h2>
+          <p>Três modos, cada um do seu jeito.</p>
+        </div>
+        <div class="front-modes-list">
+          <a href="modos.html#survival" class="front-mode"
+            ><span class="front-mode-name">Survival</span
+            ><span class="front-mode-detail"
+              >Construa sua base, proteja terrenos e negocie usando BC$.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          ><a href="modos.html#creative" class="front-mode"
+            ><span class="front-mode-name">Creative</span
+            ><span class="front-mode-detail">Um espaço para construir e testar ideias.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          >
+          <a href="modos.html#block-pillar" class="front-mode front-mode-pillar"
+            ><span class="front-mode-name">Block Pillar</span
+            ><span class="front-mode-detail">Conheça o novo modo da BlockCity e descubra essa nova experiência dentro do servidor.</span
+            ><span class="front-mode-arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="front-scenes" aria-labelledby="scenes-title">
+        <div class="front-scenes-heading">
+          <div>
+            <h2 id="scenes-title">Por dentro do servidor</h2>
+            <p>Fotos feitas no BlockCity, sem imagem de banco.</p>
+          </div>
+          <a class="front-link" href="galeria.html"
+            >Abrir galeria <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="front-scenes-grid">
+          <a href="galeria.html" class="front-scene front-scene-wide"
+            ><img
+              src="assets/screenshots/lobby-noite.webp"
+              alt="Lobby do BlockCity à noite com lanternas acesas"
+              width="1370"
+              height="676"
+              loading="lazy"
+            /><span>Lobby à noite</span></a
+          ><a href="missoes.html" class="front-scene"
+            ><img
+              src="assets/screenshots/painel-missoes.webp"
+              alt="Painel de missões visto dentro do BlockCity"
+              width="1370"
+              height="676"
+              loading="lazy"
+            /><span>Missões</span></a
+          >
+        </div>
+      </section>
+      <section class="front-last">
+        <div>
+          <h2>O BlockCity é feito por quem joga.</h2>
+          <p>Entre no Discord para acompanhar notícias, conversar e participar da comunidade.</p>
+        </div>
+        <a
+          data-discord-link=""
+          class="front-link"
+          href="{{discordUrl}}"
+          rel="noopener noreferrer"
+          target="_blank"
+          >Abrir Discord <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+    <!-- @footer -->
+  </body>
+</html>
